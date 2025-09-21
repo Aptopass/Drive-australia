@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What does a yellow diamond-shaped sign indicate in Australia?",
+        "options": [
+            "Mandatory instruction",
+            "Warning",
+            "Speed limit",
+            "No parking"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Yellow diamond-shaped signs in Australia are warning signs, indicating potential hazards."
+    },
+    {
+        "question": "What is the default speed limit in built-up areas in Australia?",
+        "options": ["40 km/h", "50 km/h", "60 km/h", "70 km/h"],
+        "correctAnswer": 1,
+        "explanation": "The default speed limit in built-up areas in Australia is 50 km/h unless otherwise signed."
+    }
+]
